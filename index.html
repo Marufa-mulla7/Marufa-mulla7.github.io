@@ -81,7 +81,7 @@ h1{font-size:clamp(60px,11vw,150px);line-height:.82;letter-spacing:-.075em;margi
 .contact-links a{border:1px solid #333;padding:13px 16px;font-size:11px;letter-spacing:.08em;transition:.2s}
 .contact-links a:hover{background:#f4f4f0;color:#050505}
 footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#666;font-size:10px;letter-spacing:.1em}
-.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}
+.reveal{opacity:1;transform:none;transition:opacity .7s,transform .7s}
 .reveal.show{opacity:1;transform:none}
 @media(max-width:800px){
  nav{display:none}
@@ -112,13 +112,14 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
 <main>
 <section class="hero" id="home">
   <div class="hero-inner reveal">
-    <div class="kicker">ASPIRING SOFTWARE DEVELOPER · AI & ML ENTHUSIAST</div>
+    <div class="kicker">COMPUTER SCIENCE ENGINEERING STUDENT · AI/ML & SOFTWARE DEVELOPMENT</div>
     <h1>MARUFA<br><span class="stroke">MULLA</span></h1>
-    <p>Final-year Computer Science Engineering student with a growing interest in AI, Machine Learning and software development — currently building projects and preparing for placements.</p>
+    <p>Final-year Computer Science Engineering student building practical AI/ML and software applications. Co-author of a machine learning research paper and verified Agensi creator with a published local AI skill.</p>
     <div class="pills">
       <span class="pill">PYTHON</span><span class="pill">JAVA</span><span class="pill">C</span>
-      <span class="pill">AI / ML</span><span class="pill">WEB TECHNOLOGY</span>
+      <span class="pill">AI / ML</span><span class="pill">WEB TECHNOLOGY</span><span class="pill">RESEARCH CO-AUTHOR</span><span class="pill">VERIFIED AGENSI CREATOR</span>
     </div>
+    <div class="contact-links" style="margin-top:24px"><a href="Marufa_Mulla_Final_Resume.pdf" download>DOWNLOAD RESUME</a><a href="#projects">VIEW PROJECTS</a></div>
   </div>
   <div class="scroll">SCROLL / SWIPE TO EXPLORE ↓</div>
   <div class="number">01</div>
@@ -129,7 +130,7 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
   <div class="section-head"><h2>ABOUT</h2><span>02 / 06</span></div>
   <div class="about-grid">
     <div>
-      <p class="big">Final-year CSE student, growing interest in AI, ML and software development, currently preparing for placements, looking for an entry-level opportunity to apply Python, web tech and ML to build practical solutions.</p>
+      <p class="big">I build practical AI and software systems, from training computer vision models to developing local LLM-powered applications. I am seeking entry-level AI/ML and software development opportunities.</p>
       <p class="muted">Based in Vijayapura, Karnataka.</p>
     </div>
     <div class="info">
@@ -148,13 +149,14 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
 <div class="container reveal">
   <div class="section-head"><h2>SKILLS</h2><span>03 / 06</span></div>
   <div class="skills">
-    <div class="skill"><div>01</div><b>Python · Java · C</b><small>Programming languages and problem-solving foundations.</small></div>
-    <div class="skill"><div>02</div><b>HTML · CSS</b><small>Web technologies for building practical interfaces.</small></div>
-    <div class="skill"><div>03</div><b>Artificial Intelligence</b><small>Exploring intelligent systems and applied AI.</small></div>
-    <div class="skill"><div>04</div><b>Machine Learning</b><small>Predictive modelling and image/data-driven solutions.</small></div>
-    <div class="skill"><div>05</div><b>Git · GitHub</b><small>Version control and project collaboration.</small></div>
-    <div class="skill"><div>06</div><b>VS Code</b><small>Primary development environment.</small></div>
-    <div class="skill"><div>07</div><b>Microsoft 365 Copilot</b><small>AI-assisted productivity and workflows.</small></div>
+    <div class="skill"><div>01</div><b>Python · Java · C</b><small>Programming and problem-solving foundations.</small></div>
+    <div class="skill"><div>02</div><b>HTML · CSS · Flask</b><small>Web interfaces and Python application development.</small></div>
+    <div class="skill"><div>03</div><b>LLMs · RAG · Ollama</b><small>Local AI inference, embeddings and semantic retrieval.</small></div>
+    <div class="skill"><div>04</div><b>Deep Learning · CNNs</b><small>ResNet50, EfficientNet-B0 and transfer learning.</small></div>
+    <div class="skill"><div>05</div><b>Explainable AI</b><small>Grad-CAM, Monte Carlo Dropout and model comparison.</small></div>
+    <div class="skill"><div>06</div><b>Data & Evaluation</b><small>Dataset auditing, perceptual hashing and leakage-aware splits.</small></div>
+    <div class="skill"><div>07</div><b>SQLite · PyQt5</b><small>Local analytics and desktop applications.</small></div>
+    <div class="skill"><div>08</div><b>Git · GitHub · pytest</b><small>Version control and automated testing.</small></div>
   </div>
 </div>
 </section>
@@ -163,28 +165,22 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
 <div class="container reveal">
   <div class="section-head"><h2>PROJECTS</h2><span>04 / 06</span></div>
   <div class="projects">
-    <a class="project" href="https://github.com/Marufa-mulla7" target="_blank">
-      <div class="num">01 / FINAL YEAR</div><h3>Eye Anomaly Detection in Humans Using Machine Learning</h3>
-      <p>ML system scanning eye image data for anomalies to assist early diagnosis.</p>
-      <div class="tech"><span>PYTHON</span><span>MACHINE LEARNING</span><span>IMAGE DATA</span></div>
+    <a class="project" href="https://github.com/Marufa-mulla7/eye-anomaly-detection" target="_blank" rel="noopener noreferrer">
+      <div class="num">01 / FINAL-YEAR GROUP PROJECT</div><h3>Eye Anomaly Detection in Humans Using Machine Learning</h3>
+      <p>Independently implemented the software for a collaborative five-class retinal image classification project. Audited a 4,600-image dataset and trained ResNet50 and EfficientNet-B0 locally.</p>
+      <p><strong>96.23% EfficientNet-B0 · 95.20% ResNet50</strong> on 583 held-out test images. Integrated Grad-CAM, Monte Carlo Dropout, model comparison, batch analysis and reports in Flask.</p>
+      <p>Academic screening-support prototype; not clinically validated or intended for diagnosis.</p>
+      <div class="tech"><span>PYTHON</span><span>RESNET50</span><span>EFFICIENTNET-B0</span><span>FLASK</span><span>GRAD-CAM</span></div>
     </a>
-    <a class="project" href="https://github.com/Marufa-mulla7" target="_blank">
-      <div class="num">02 / COMPUTER VISION</div><h3>Satellite Deforestation Detector</h3>
-      <p>Land-cover classifier flagging deforestation and vegetation change from satellite imagery.</p>
-      <div class="tech"><span>PYTHON</span><span>AI / ML</span><span>SATELLITE IMAGERY</span></div>
-    </a>
-    <a class="project" href="https://github.com/Marufa-mulla7" target="_blank">
-      <div class="num">03 / PREDICTIVE ANALYTICS</div><h3>Customer Churn Prediction & Risk Dashboard</h3>
-      <p>Churn-prediction model with a dashboard ranking customers by risk.</p>
-      <div class="tech"><span>PYTHON</span><span>ML</span><span>DASHBOARD</span></div>
-    </a>
-    <a class="project" href="https://github.com/Marufa-mulla7" target="_blank">
-      <div class="num">04 / MINI PROJECT</div><h3>Computer Science Department Chatbot</h3>
-      <p>Chatbot answering common department queries and making information easier to access.</p>
-      <div class="tech"><span>PYTHON</span><span>CHATBOT</span></div>
+    <a class="project" href="https://github.com/Marufa-mulla7/cs-department-chatbot" target="_blank" rel="noopener noreferrer">
+      <div class="num">02 / PUBLISHED AI SKILL</div><h3>CS Department Chatbot</h3>
+      <p>Local LLM-powered FAQ assistant using Ollama and retrieval-augmented generation over department documents. Features streaming responses, source identification, SQLite analytics and FAQ fallback.</p>
+      <p>Adapted into a standalone AI agent skill, approved and published on Agensi. Uses illustrative department data.</p>
+      <div class="tech"><span>PYTHON</span><span>FLASK</span><span>OLLAMA</span><span>RAG</span><span>SQLITE</span><span>PYQT5</span></div>
     </a>
   </div>
-  <p class="muted" style="margin-top:20px;font-size:12px">All projects → <a href="https://github.com/Marufa-mulla7" target="_blank"><u>github.com/Marufa-mulla7</u></a></p>
+  <div class="contact-links" style="margin-top:20px"><a href="https://www.agensi.io/skills/cs-department-chatbot-local-ai-assistant" target="_blank" rel="noopener noreferrer">VIEW LIVE AGENSI SKILL</a></div>
+  <p class="muted" style="margin-top:20px;font-size:12px">All projects → <a href="https://github.com/Marufa-mulla7" target="_blank" rel="noopener noreferrer"><u>github.com/Marufa-mulla7</u></a></p>
 </div>
 </section>
 
@@ -192,6 +188,9 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
 <div class="container reveal">
   <div class="section-head"><h2>ACHIEVEMENTS</h2><span>05 / 06</span></div>
   <div class="timeline">
+    <div class="item"><div class="date">NOV 2026</div><div><h3>Research Publication · Co-author</h3><p>Eye Anomaly Detection in Humans Using Machine Learning — International Journal of Current Science (IJCSPUB), Volume 16, Issue 4, Paper ID IJCSP26D1121. Contributed the software implementation and model training.</p></div></div>
+    <div class="item"><div class="date">DEC 2026</div><div><h3>Published AI Skill · Verified Agensi Creator</h3><p>CS Department Chatbot – Local AI Assistant approved and published as a free AI agent skill.</p><p><a href="https://www.agensi.io/skills/cs-department-chatbot-local-ai-assistant" target="_blank" rel="noopener noreferrer"><u>View marketplace listing</u></a></p></div></div>
+
     <div class="item"><div class="date">IDEATHON</div><div><h3>Top 25 of 61 teams</h3><p>Participated in an Ideathon in Belagavi and cleared the first round.</p></div></div>
     <div class="item"><div class="date">LEADERSHIP</div><div><h3>Team leader & team member</h3><p>Served as team leader and team member across activities.</p></div></div>
     <div class="item"><div class="date">CAMPUS</div><div><h3>Event host & anchor</h3><p>Skilled anchor and event host on campus.</p></div></div>
@@ -216,15 +215,15 @@ footer{padding:25px 7vw;border-top:1px solid var(--line);display:flex;justify-co
   <h2>LET'S BUILD<br><span class="stroke">SOMETHING.</span></h2>
   <div class="contact-links">
     <a href="mailto:marufamulla77@gmail.com">EMAIL</a>
-    <a href="https://linkedin.com/in/marufa-mulla-6a626b2ba" target="_blank">LINKEDIN</a>
-    <a href="https://github.com/Marufa-mulla7" target="_blank">GITHUB</a>
+    <a href="https://linkedin.com/in/marufa-mulla-6a626b2ba" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+    <a href="https://github.com/Marufa-mulla7" target="_blank" rel="noopener noreferrer">GITHUB</a>
   </div>
   <p class="muted" style="margin-top:28px">Vijayapura, Karnataka · marufamulla77@gmail.com</p>
 </div>
 </section>
 </main>
 
-<footer><span>MARUFA MULLA</span><span>ASPIRING SOFTWARE DEVELOPER · AI & ML</span></footer>
+<footer><span>MARUFA MULLA</span><span>AI/ML & SOFTWARE DEVELOPMENT</span></footer>
 
 <script>
 const cursor=document.getElementById('cursor');
